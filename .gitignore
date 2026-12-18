@@ -1,0 +1,15 @@
+.idea/
+venv/
+__pycache__/
+*.pyc
+
+Mobile/.dart_tool/
+Mobile/.flutter-plugins-dependencies
+Mobile/build/
+Mobile/.idea/
+Mobile/android/key.properties
+Mobile/android/app/*.jks
+Mobile/android/app/*.keystore
+
+.env
+*.log
